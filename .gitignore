@@ -6,3 +6,6 @@ dist/
 .swarm/
 ruvector.db
 .claude/
+.idea/
+agentdb.rvf*
+graphify-out/
